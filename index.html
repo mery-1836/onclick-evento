@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Petlopedia</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <div id="logo">Petlopedia</div>
+            <input type="text" id="search" placeholder="Buscar mascotas" />
+            <button onclick="cambiar_texto(this)" id="login" >Iniciar Sesíon</button>
+        </header>
+        <main>
+        <section>
+            <div class="contenedor">
+                <h2>Gato atigrado</h2>
+                <p class="p1">Sustantivo</p>
+                <p>Plural: Gatos Atigrados</p>
+                <p>Un gato con un pelaje distintivo que presenta rayas, puntos o patrones en remolino, usualmente con una marca en forma de "M" en su frente</p>
+                <button onclick="meGusta()"  class="boton1">22 me gusta</button>
+                
+            </div>
+        </section>
+        <section>
+            <div class="contenedor">
+                <h2>Golden Retriver</h2>
+                <p class="p1">Sustantivo</p>
+                <p>Plural: Golden Retrivers</p>
+                <p>Una raza de perro amistosa, inteligente y devota, conocida por su pelaje dorado y su habilidad para recuperar objetos sin dañarlos</p>
+                <button id="like" class="boton1">45 me gusta</button>
+            </div>
+        </section>
+        </main>
+        <aside class="contenedor2">
+            <p>Petlopedia está definida por Ti</p>
+            <button onclick="eliminar(this)" class="boton2">Agregar Definición</button>
+        </aside>
+        <script src="script.js"></script>
+    </body>
+</html>
